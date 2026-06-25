@@ -1,5 +1,7 @@
 """Statistical functions."""
 
+from __future__ import annotations
+
 from collections import Counter
 from math import sqrt
 
